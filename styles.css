@@ -113,7 +113,7 @@ h1 span { display: inline-block; width: .133em; height: .133em; margin-left: .06
 .button:hover { transform: translateY(-2px); border-color: var(--text) }
 .primary:hover { background: var(--orange-light); border-color: var(--orange-light) }
 .button:active { box-shadow: none; transform: translateY(2px) }
-.social { margin-top: 34px; gap: 21px }
+.social { margin-top: 34px; gap: 21px; flex-wrap: wrap }
 .social a { height: 32px; transition: color .2s, transform .2s }
 .social svg { width: 23px; height: 23px }
 .social a:hover, footer a:hover { color: var(--orange); transform: translateY(-1px) }
@@ -279,8 +279,11 @@ article:hover button svg { color: var(--orange) }
 #contact::before { transform: rotate(180deg) }
 #contact h2 { font-size: clamp(60px, 8vw, 100px) }
 #contact p { max-width: 48ch; font-size: 18px; margin: 16px 0 32px }
-.email { position: relative; width: fit-content; max-width: 100%; gap: 15px; font-size: clamp(15px, 2.2vw, 30px); letter-spacing: -.03em }
-.email a { overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 7px }
+.phone, .email { width: fit-content; max-width: 100%; gap: 15px; font-size: clamp(17px, 2.2vw, 30px); letter-spacing: -.03em }
+.phone, .email a { overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 7px }
+.phone { display: flex; align-items: center; min-height: 44px; margin-bottom: 12px }
+.phone svg, .phone:hover { color: var(--orange-light) }
+.email { position: relative }
 .email button, dialog button { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 6px; border: 1px solid var(--border) }
 .email button:hover, dialog button:hover { background: var(--orange); color: var(--on-orange) }
 .email span { position: absolute; right: 0; top: 115%; font: 500 14px/1.6 var(--mono); color: var(--orange-light) }
@@ -377,6 +380,7 @@ dialog li::marker { color: var(--orange) }
   .skills .tags span { font-size: 12px }
   #contact { padding-block: 54px }
   #contact p { font-size: 16px }
+  .phone { gap: 8px; font-size: clamp(17px, 3.76vw, 20px); margin-bottom: 6px }
   .email { gap: 8px; font-size: min(3.76vw, 20px) }
   .email button { width: 34px; height: 34px }
   footer { flex-wrap: wrap; gap: 15px }
