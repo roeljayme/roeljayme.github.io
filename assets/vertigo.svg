@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" fill="#f6f5f4" font-family="Arial,sans-serif">
+  <path transform="translate(33 95) scale(1)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#bddfff"/><path transform="translate(539 63) scale(0.85)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#bddfff"/><path transform="translate(557 91) scale(0.5)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#bddfff"/><path transform="translate(28 234) scale(0.5)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#bddfff"/><path transform="translate(47 248) scale(0.85)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#bddfff"/>
+  <rect x="76" y="43" width="458" height="300" rx="12" fill="#0d0c11"/>
+  <rect x="71" y="38" width="458" height="300" rx="12" fill="#121c2c" stroke="#83baf7" stroke-width="2.4"/>
+  <path d="M71 70V50q0-12 12-12h434q12 0 12 12v20z" stroke="#83baf7" stroke-width="2.4" fill="#213655"/>
+  <g stroke="#0d0c11" stroke-width="1.6">
+    <circle cx="90" cy="54" r="5" fill="#ff824b"/><circle cx="107" cy="54" r="5" fill="#ffd477"/><circle cx="124" cy="54" r="5" fill="#82d1a6"/>
+    <path stroke="#bddfff" d="M465 59h11m10-10h10v10h-10zm20 0 10 10m0-10-10 10" fill="none"/>
+  </g>
+  <text x="300" y="58" font-family="monospace" font-size="13" text-anchor="middle">Vertigo assessment</text>
+  <text x="97" y="110" font-size="21" font-weight="bold">Eye tracking</text>
+  <rect x="391" y="88" width="115" height="29" rx="6" fill="#2462b9"/>
+  <text x="415" y="107" font-size="12" fill="white">View report</text>
+  <rect x="95" y="131" width="200" height="158" rx="8" fill="#172b50"/>
+  <path d="M118 210q76-88 154 0-78 88-154 0Z" stroke="#8ed3ff" fill="none" stroke-width="3"/>
+  <circle cx="195" cy="210" r="41" fill="#3288e8"/>
+  <circle cx="195" cy="210" r="22" fill="#172b50"/>
+  <circle cx="209" cy="196" r="6" fill="#fff"/>
+  <path d="M104 210h182m-91-70v140" stroke="white" stroke-dasharray="5 4"/>
+  <g font-size="13" font-weight="bold"><text x="317" y="152">Horizontal gaze</text><text x="317" y="235">Vertical gaze</text></g>
+  <path d="M315 200h180m-180 80h180" stroke="#3b5877" />
+  <path d="M317 193h12l5-6 6 7 12-25 13 24 9-5 6 6 10-17 8 15 11-26 13 28h12l5-5 6 5 15-19 7 17h24m-174 77h10l10-3 6 7 6-17 10 15 9-8 10 8 9-24 8 21 10-5 6 8 15-5 7 4 9-18 8 15h39" stroke="#72b6ff" stroke-width="3" fill="none"/>
+  <g transform="translate(461 181) scale(5)" shape-rendering="crispEdges" fill="#69a7ff"><path fill="#111c2b" d="M0 8h2V6h2V4h3V3h7v1h3v2h2v2h2v5h-2v2h-2v2h-3v1H7v-1H4v-2H2v-2H0z"/>
+  <path fill="white" d="M1 9h2V7h2V5h3V4h5v1h3v2h2v2h2v3h-2v2h-2v2h-3v1H8v-1H5v-2H3v-2H1z"/>
+  <path d="M5 8h1V6h2V5h5v1h2v2h1v5h-1v2h-2v1H8v-1H6v-2H5z"/>
+  <path fill="#172b50" d="M7 9h2V7h3v2h2v4h-2v1H9v-1H7z"/><path fill="white" d="M11 7h3v3h-3z"/></g>
+</svg>

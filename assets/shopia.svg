@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" fill="#f6f5f4" font-family="Arial,sans-serif">
+  <path transform="translate(33 95) scale(1)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#e7d9ff"/><path transform="translate(539 63) scale(0.85)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#e7d9ff"/><path transform="translate(557 91) scale(0.5)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#e7d9ff"/><path transform="translate(28 234) scale(0.5)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#e7d9ff"/><path transform="translate(47 248) scale(0.85)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#e7d9ff"/>
+  <rect x="76" y="43" width="458" height="300" rx="12" fill="#0d0c11"/>
+  <rect x="71" y="38" width="458" height="300" rx="12" fill="#191723" stroke="#af94ee" stroke-width="2.4"/>
+  <path d="M71 70V50q0-12 12-12h434q12 0 12 12v20z" stroke="#af94ee" stroke-width="2.4" fill="#33294b"/>
+  <g stroke="#0d0c11" stroke-width="1.6">
+    <circle cx="90" cy="54" r="5" fill="#ff824b"/><circle cx="107" cy="54" r="5" fill="#ffd477"/><circle cx="124" cy="54" r="5" fill="#82d1a6"/>
+    <path stroke="#e7d9ff" d="M465 59h11m10-10h10v10h-10zm20 0 10 10m0-10-10 10" fill="none"/>
+  </g>
+  <text x="300" y="58" font-family="monospace" font-size="13" text-anchor="middle">Shopia AI</text>
+  <path fill="#242032" d="M73 72h109v238H73z"/>
+  <path d="M182 72v238" stroke="#483f64"/>
+  <g fill="#b394ff"><path d="M97 86v7l6-4 3 5-6 3 6 3-3 5-6-4v7h-6v-7l-6 4-3-5 6-3-6-3 3-5 6 4v-7Z"/>
+  <rect x="82" y="124" width="90" height="25" rx="5"/></g>
+  <text x="111" y="103" font-size="17" font-weight="bold">Shopia</text>
+  <g font-size="10.5"><text x="91" y="140" fill="#151221" font-weight="bold">+  New chat</text>
+  <text x="88" y="175">Recent chats</text><text x="88" y="198" fill="#c8bddf">Content ideas</text><text x="88" y="220" fill="#c8bddf">Research notes</text><text x="88" y="242" fill="#c8bddf">Article outline</text></g>
+  <g fill="#b394ff"><path d="M349 90q0 18-18 18 18 0 18 18 0-18 18-18-18 0-18-18"/><path d="M365 84q0 9-9 9 9 0 9 9 0-9 9-9-9 0-9-9"/></g>
+  <text x="355" y="151" text-anchor="middle" font-size="20" font-weight="bold">How can I help you?</text>
+  <rect x="218" y="174" width="273" height="77" rx="10" fill="#282339" stroke="#7964a8" stroke-width="1.5"/>
+  <text x="231" y="196" font-size="12" fill="#c3b8d9">Ask Shopia anything...</text>
+  <circle cx="465" cy="229" r="13" fill="#b394ff"/><path d="M465 236v-13m-6 6 6-6 6 6" stroke="#191723" stroke-width="2" fill="none"/>
+  <path d="M230 229h13m-6-6v12" stroke="#dccdfc" stroke-width="2"/>
+  <g transform="translate(461 181) scale(5)" shape-rendering="crispEdges" fill="#ff7739"><g transform="translate(1 2)">
+  <path fill="#211d2a" d="M0 0h2v1h2v1h2v1h2v1h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h1v1h1v1h1v1h1v1h1v1h-1v1h-1v1h-1v1h-2v-1H9v-1H8v-1H7v-1H6v-1H5v-1H4v2H3v2H1v-7H0z"/>
+  <path fill="white" d="M1 2h2v1h2v1h2v1h2v1h2v1h2v1h-2v1H9v1H7v2h1v1h1v1h1v1h1v1h1v1h-1v1h-1v-1H9v-1H8v-1H7v-1H6v-1H5v-1H4v1H3v1H2v-4H1z"/></g></g>
+</svg>

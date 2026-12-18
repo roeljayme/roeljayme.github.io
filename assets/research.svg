@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" fill="#f6f5f4" font-family="Arial,sans-serif">
+  <path transform="translate(33 95) scale(1)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#ffddaa"/><path transform="translate(539 63) scale(0.85)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#ffddaa"/><path transform="translate(557 91) scale(0.5)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#ffddaa"/><path transform="translate(28 234) scale(0.5)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#ffddaa"/><path transform="translate(47 248) scale(0.85)" d="M8 0h4v6h2v2h6v4h-6v2h-2v6H8v-6H6v-2H0V8h6V6h2z" fill="#ffddaa"/>
+  <rect x="76" y="43" width="458" height="300" rx="12" fill="#0d0c11"/>
+  <rect x="71" y="38" width="458" height="300" rx="12" fill="#211d1e" stroke="#d79a66" stroke-width="2.4"/>
+  <path d="M71 70V50q0-12 12-12h434q12 0 12 12v20z" stroke="#d79a66" stroke-width="2.4" fill="#40302a"/>
+  <g stroke="#0d0c11" stroke-width="1.6">
+    <circle cx="90" cy="54" r="5" fill="#ff824b"/><circle cx="107" cy="54" r="5" fill="#ffd477"/><circle cx="124" cy="54" r="5" fill="#82d1a6"/>
+    <path stroke="#ffddaa" d="M465 59h11m10-10h10v10h-10zm20 0 10 10m0-10-10 10" fill="none"/>
+  </g>
+  <text x="300" y="58" font-family="monospace" font-size="13" text-anchor="middle">Research database</text>
+  <rect x="92" y="88" width="24" height="28" rx="3" fill="#228653"/>
+  <path stroke="white" fill="none" d="M97 98h14v12H97zM104 98v12m-7-8h14m-14 4h14"/>
+  <text x="130" y="109" font-size="19" font-weight="bold">Prospect research</text>
+  <rect x="385" y="89" width="121" height="24" rx="4" fill="#332d2b" stroke="#72625b"/>
+  <text x="400" y="105" font-size="12" fill="#cfc4bf">Search records</text>
+  <path fill="#43362e" d="M90 133h418v32H90z"/>
+  <path stroke="#56463e" fill="none" d="M90 310V133h418v177m-418-145h418m-418 35h418m-418 35h418m-418 35h418m-275-137v177m134-177v177"/>
+  <g font-size="12" font-weight="bold"><text x="105" y="154">Company</text><text x="248" y="154">Industry</text><text x="382" y="154">Status</text></g>
+  <g transform="translate(0 182)"><circle cx="109" r="7" fill="#81bbb0"/><rect x="125" y="-4" width="85" height="8" rx="4" fill="#8b817f"/><text x="248" y="4" font-size="12">Technology</text><rect x="382" y="-10" width="69" height="20" rx="10" fill="#173d33"/><text x="394" y="4" font-size="11" fill="#78e6ac">Verified</text></g><g transform="translate(0 217)"><circle cx="109" r="7" fill="#ffac67"/><rect x="125" y="-4" width="71" height="8" rx="4" fill="#8b817f"/><text x="248" y="4" font-size="12">Healthcare</text><rect x="382" y="-10" width="69" height="20" rx="10" fill="#173d33"/><text x="394" y="4" font-size="11" fill="#78e6ac">Verified</text></g><g transform="translate(0 252)"><circle cx="109" r="7" fill="#9cb2ec"/><rect x="125" y="-4" width="80" height="8" rx="4" fill="#8b817f"/><text x="248" y="4" font-size="12">Finance</text><rect x="382" y="-10" width="69" height="20" rx="10" fill="#173d33"/><text x="394" y="4" font-size="11" fill="#78e6ac">Verified</text></g><g transform="translate(0 287)"><circle cx="109" r="7" fill="#c2adf1"/><rect x="125" y="-4" width="68" height="8" rx="4" fill="#8b817f"/><text x="248" y="4" font-size="12">Research</text><rect x="382" y="-10" width="69" height="20" rx="10" fill="#173d33"/><text x="394" y="4" font-size="11" fill="#78e6ac">Verified</text></g>
+  <g transform="translate(461 181) scale(5)" shape-rendering="crispEdges" fill="#ffb738"><path fill="#27232a" d="M0 4h2V2h2V0h8v2h2v2h2v7h-1v1h1v1h2v2h2v2h2v3h-2v2h-3v-2h-2v-2h-2v-2h-1v-1h-1v1H4v-2H2v-2H0z"/>
+  <path d="M1 5h2V3h2V1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1zM14 13h1v1h2v2h2v2h2v1h-2v2h-1v-2h-2v-2h-2v-2h-1v-1h1z"/>
+  <path fill="#27232a" d="M3 5h2V3h6v2h2v6h-2v2H5v-2H3z"/>
+  <path fill="#b8e3fb" d="M4 6h2V4h4v2h2v4h-2v2H6v-2H4z"/><path fill="white" d="M5 6h1V5h3v1H7v1H6v2H5z"/></g>
+</svg>
